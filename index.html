@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سوريا في ملتقى العواصف: التوظيف الجيوسياسي والمناخ وحروب لا تُعلن</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: #f8f6f1;
+    color: #1c1c1c;
+    line-height: 1.95;
+    font-size: 18px;
+  }
+
+  /* ===== COVER ===== */
+  .cover {
+    min-height: 100vh;
+    background: #111827;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 75%, rgba(160,60,30,0.20) 0%, transparent 55%),
+      radial-gradient(ellipse at 75% 15%, rgba(40,80,140,0.14) 0%, transparent 50%),
+      radial-gradient(ellipse at 55% 50%, rgba(30,100,80,0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  .cover-label {
+    color: #b89850;
+    font-size: 12px;
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    font-family: 'Arial', sans-serif;
+    font-weight: 700;
+    margin-bottom: 32px;
+    position: relative;
+  }
+
+  .cover h1 {
+    color: #f0ece0;
+    font-size: clamp(1.9rem, 4.5vw, 3.2rem);
+    line-height: 1.35;
+    font-weight: 700;
+    max-width: 840px;
+    margin-bottom: 30px;
+    position: relative;
+  }
+
+  .cover h1 em {
+    color: #c8784a;
+    font-style: normal;
+  }
+
+  .cover-subtitle {
+    color: #8090a8;
+    font-size: 1.08rem;
+    max-width: 620px;
+    line-height: 1.75;
+    margin-bottom: 52px;
+    font-family: 'Arial', sans-serif;
+    position: relative;
+  }
+
+  .cover-meta {
+    color: #4a5060;
+    font-size: 12px;
+    font-family: 'Arial', sans-serif;
+    border-top: 1px solid #1e2230;
+    padding-top: 20px;
+    width: 100%;
+    max-width: 620px;
+    position: relative;
+  }
+
+  .cover-meta span { margin: 0 14px; }
+
+  /* ===== BODY ===== */
+  .body-wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 72px 32px 110px;
+  }
+
+  /* Lede */
+  .lede {
+    font-size: 1.21rem;
+    color: #2a2a2a;
+    line-height: 1.88;
+    margin-bottom: 52px;
+    border-right: 4px solid #b87a44;
+    padding-right: 24px;
+  }
+
+  .lede::first-letter {
+    float: right;
+    font-size: 4.4rem;
+    line-height: 0.82;
+    margin-left: 13px;
+    margin-bottom: 4px;
+    color: #b87a44;
+    font-weight: 700;
+  }
+
+  /* Headings */
+  h2 {
+    font-size: 1.52rem;
+    font-weight: 700;
+    color: #111827;
+    margin: 64px 0 22px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ddd6c6;
+  }
+
+  h3 {
+    font-size: 1.17rem;
+    font-weight: 700;
+    color: #3a3020;
+    margin: 38px 0 14px;
+  }
+
+  p { margin-bottom: 24px; }
+
+  /* Pull quote */
+  blockquote.pull {
+    margin: 48px 0;
+    padding: 26px 30px;
+    background: #f0e6d6;
+    border-right: 5px solid #b87a44;
+    font-size: 1.17rem;
+    font-style: italic;
+    color: #3a2e20;
+    line-height: 1.8;
+  }
+
+  /* Analytical boxes */
+  .analysis-box {
+    background: #111827;
+    color: #ccd0e0;
+    border-radius: 5px;
+    padding: 32px 34px;
+    margin: 48px 0;
+    font-family: 'Arial', sans-serif;
+    font-size: 0.93rem;
+    line-height: 1.8;
+  }
+
+  .analysis-box .box-label {
+    color: #b89850;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+    display: block;
+  }
+
+  .analysis-box h4 {
+    color: #e0d8c8;
+    font-size: 1.03rem;
+    margin-bottom: 14px;
+    font-weight: 700;
+  }
+
+  .analysis-box p {
+    color: #a8b0c0;
+    font-size: 0.92rem;
+    margin-bottom: 12px;
+  }
+
+  .analysis-box .actor {
+    color: #c8784a;
+    font-weight: 700;
+  }
+
+  .analysis-box .note {
+    color: #6878a0;
+    font-size: 0.84rem;
+    margin-top: 16px;
+    border-top: 1px solid #1e2a3a;
+    padding-top: 12px;
+    font-style: italic;
+  }
+
+  /* Scenario table */
+  .sc-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 24px 0 8px;
+    font-family: 'Arial', sans-serif;
+    font-size: 0.88rem;
+  }
+
+  .sc-table th {
+    background: #1e2840;
+    color: #b89850;
+    padding: 10px 14px;
+    text-align: right;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    border: 1px solid #2a3450;
+  }
+
+  .sc-table td {
+    padding: 9px 14px;
+    border: 1px solid #1e2640;
+    color: #b8c0d0;
+    background: #151e30;
+    text-align: right;
+    vertical-align: top;
+  }
+
+  .sc-table tr:nth-child(even) td { background: #181f2e; }
+
+  .sc-table td.prob { font-weight: 700; font-size: 0.9rem; }
+  .sc-table td.prob-a { color: #e8a060; }
+  .sc-table td.prob-b { color: #c8c060; }
+  .sc-table td.prob-c { color: #70a890; }
+  .sc-table td.prob-d { color: #8090b8; }
+
+  /* Climate split */
+  .climate-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin: 38px 0;
+  }
+
+  .c-card {
+    padding: 22px 24px;
+    border-radius: 4px;
+    font-family: 'Arial', sans-serif;
+    font-size: 0.92rem;
+    line-height: 1.72;
+  }
+
+  .c-card.lose {
+    background: #fef0e6;
+    border-top: 3px solid #c04a30;
+  }
+
+  .c-card.gain {
+    background: #eef4ee;
+    border-top: 3px solid #3a8050;
+  }
+
+  .c-card .clabel {
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .c-card.lose .clabel { color: #b03020; }
+  .c-card.gain .clabel { color: #2a7040; }
+
+  /* Inline highlight */
+  mark {
+    background: #f5e4cc;
+    padding: 1px 4px;
+    border-radius: 2px;
+    font-style: normal;
+  }
+
+  /* Footnote references */
+  sup a {
+    color: #7080a8;
+    font-size: 0.68rem;
+    text-decoration: none;
+    font-family: 'Arial', sans-serif;
+  }
+  sup a:hover { color: #b87a44; }
+
+  hr.break {
+    border: none;
+    border-top: 1px solid #d8d0c0;
+    margin: 58px 0;
+  }
+
+  /* References */
+  .references {
+    margin-top: 74px;
+    padding-top: 30px;
+    border-top: 2px solid #d8d0c0;
+    font-family: 'Arial', sans-serif;
+    font-size: 0.84rem;
+    color: #4a4a58;
+    line-height: 1.68;
+  }
+
+  .references h2 {
+    font-size: 1.1rem;
+    color: #3a3020;
+    border-bottom: 1px solid #d8d0c0;
+    margin-top: 0;
+    margin-bottom: 22px;
+  }
+
+  .references ol { padding-right: 20px; }
+  .references ol li { margin-bottom: 9px; }
+  .references a { color: #5070a0; word-break: break-all; }
+
+  /* Signature */
+  .signature {
+    margin-top: 52px;
+    padding-top: 22px;
+    border-top: 1px solid #d8d0c0;
+    font-family: 'Arial', sans-serif;
+    font-size: 0.9rem;
+    color: #505060;
+    line-height: 1.7;
+  }
+
+  .signature strong {
+    display: block;
+    color: #2a2a3a;
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .climate-split { grid-template-columns: 1fr; }
+    .cover h1 { font-size: 1.8rem; }
+    .body-wrap { padding: 42px 20px 80px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================= COVER ============================= -->
+<div class="cover">
+  <div class="cover-label">منتدى الاستقلال للدراسات السياسية والاستراتيجية — دمشق</div>
+  <h1>سوريا في ملتقى العواصف:<br>
+  <em>التوظيف الجيوسياسي المتبادل</em><br>
+  والمناخ وحروب لا تُعلن</h1>
+  <p class="cover-subtitle">
+    تحليل مُعمَّق يُطبّق نظرية التوظيف الجيوسياسي (GIT) على سوريا — بين حرب تشتعل في الجوار وسلام هشّ في الداخل وشُحّ مائي يُعيد رسم خريطة القوة
+  </p>
+  <div class="cover-meta">
+    <span>8 أيار/مايو 2026</span>
+    <span>|</span>
+    <span>نايف شعبان</span>
+    <span>|</span>
+    <span>جيوسياسة — بيئة — أمن إقليمي</span>
+  </div>
+</div>
+
+<!-- ============================= BODY ============================= -->
+<div class="body-wrap">
+
+<p class="lede">
+في صبيحة الثامن من نيسان/أبريل 2026، أعلن دونالد ترامب أن الولايات المتحدة وإيران اتفقتا على هدنة أسبوعين بوساطة باكستانية.<sup><a href="#ref1">[1]</a></sup> في تلك اللحظة بالذات، كانت ناقلات النفط تتلمّس طريقها بحذر عبر مضيق هرمز لأول مرة منذ أربعين يوماً من الإغلاق. وفي دمشق — على بُعد ألفي كيلومتر من نقطة الشرارة — كانت الخارجية السورية تُنهي صياغة اتفاقية مشاريع مشتركة مع أنقرة في إطار ما بات يُعرف بـ"مشروع البحار الأربعة".<sup><a href="#ref2">[2]</a></sup> وبعد أقل من أسبوعين، أعلنت المفوضية الأوروبية استئناف اتفاقية التعاون مع سوريا وحزمة دعم بـ620 مليون يورو.<sup><a href="#ref3">[3]</a></sup> ثلاثة مشاهد متزامنة لا تبدو في أي خريطة تحليلية واحدة — لكنها في الواقع فصول متشابكة في رواية إقليمية واحدة، كاتبها الرئيسي غائب.
+</p>
+
+<p>
+هذه الورقة ليست تقريراً إخبارياً عن أحداث متراكمة. إنها محاولة لقراءتها من مستوى تحليلي أعلى، بأدوات تستمد مرجعيتها من التقليد السياسي العربي الإسلامي أولاً، وتستعين بالأطر الغربية للمقارنة النقدية لا كأساس. محور الأداة: نظرية التوظيف الجيوسياسي (GIT) التي ترى في الأزمات الإقليمية الكبرى <mark>ليس صراعاً على الموارد بل توظيفاً متبادلاً متشابكاً تستخدم فيه كل قوة كل قوة أخرى لأغراض تتجاوز ما يُعلَن</mark>. وحين يبلغ هذا التوظيف ذروته بحيث لا يعود ثمة موزِّع مركزي للأوراق، نكون أمام ما يسمّيه التحليل "التوظيف المتبادل الفوضوي" — وهو الوصف الأدق لسوريا نيسان/أبريل 2026.
+</p>
+
+<hr class="break">
+
+<h2>ما جرى فعلاً: قراءة الوقائع قبل تأويلها</h2>
+
+<p>
+في 28 شباط/فبراير 2026، شنّت الولايات المتحدة وإسرائيل "عملية Epic Fury" — ضربات جوية مكثّفة طالت المنشآت العسكرية والنووية الإيرانية، وأودت بحياة المرشد الأعلى علي خامنئي في ساعاتها الأولى.<sup><a href="#ref4">[4]</a></sup> ردّت إيران بعشرات الصواريخ والمسيّرات على القواعد الأمريكية ودول الخليج، وأغلقت مضيق هرمز مما أربك حركة شحن النفط عالمياً. في غضون أسابيع، انتخب الحرس الثوري مجتبى خامنئي خلفاً لأبيه، وبدأت مفاوضات بوساطة باكستانية وصينية انتهت بهدنة هشّة في الثامن من نيسان/أبريل.<sup><a href="#ref1">[1]</a></sup> الهدنة التي لا تزال مهدّدة: هرمز يفتح ويُغلق تبعاً لتسخين الوضع في لبنان، وإيران تشترط رفع الحصار قبل أي نقاش نووي، وأمريكا تُصرّ على العكس.<sup><a href="#ref5">[5]</a></sup>
+</p>
+
+<p>
+لكن الأكثر إثارة للتحليل هو ما لم يحدث: سوريا بقيت بعيدة عن نار الحرب. لم تتحوّل إلى ممر لضربات انتقامية، ولم تُستهدَف قواعدها من أيٍّ من الأطراف. بينما كان الجيران يحترقون — لبنان تحت القصف، العراق مسرحاً لصواريخ الفصائل، دول الخليج تتلقّى ضربات إيرانية — كان أحمد الشرع يستقبل في دمشق الرئيس الأوكراني زيلينسكي (5 أبريل)،<sup><a href="#ref6">[6]</a></sup> ويرسل وزير خارجيته لأنقرة مرتين في أسبوع واحد،<sup><a href="#ref2">[2]</a></sup> ويوقّع تسع اتفاقيات مع الأردن في عمّان.<sup><a href="#ref7">[7]</a></sup> هذا الهدوء النسبي ليس حظاً. إنه ناتج بنيوي لحالة التوظيف المتبادل التي تجعل سوريا أثمن لجميع الأطراف ساحةً للعمل الدبلوماسي منها ساحةً للحرب.
+</p>
+
+<blockquote class="pull">
+"الدولة التي لا يريدها أحد أن تحترق هي الدولة التي يريد الجميع أن يمسك بها. هذا التناقض الظاهري هو بالضبط ما يُميّز سوريا 2026 عن سوريا 2011."
+</blockquote>
+
+<hr class="break">
+
+<h2>نظرية التوظيف الجيوسياسي: كل طرف يُوظّف كل طرف</h2>
+
+<p>
+حين يُحلِّل الماوردي في "الأحكام السلطانية" فكرة الوزارة، يُميّز بين وزير التفويض — الذي يتصرّف باسم السلطة بإرادة مطلقة — ووزير التنفيذ الذي يُنفّذ دون استقلالية حقيقية.<sup><a href="#ref8">[8]</a></sup> هذا التمييز ينطبق على سوريا بصورة مقلوبة لافتة: كل قوة تتعامل مع دمشق كما لو كانت "وزير التفويض" التابع لها — وكلها مخطئة في آنٍ واحد، لأن دمشق تُناور في الفراغ بين مطالبهم المتضاربة.
+</p>
+
+<p>
+نظرية التوظيف الجيوسياسي ترى في هذه الحالة بنية تحليلية محددة: كل طرف يُوظّف الآخرين لأغراضه الخاصة، في حركة دائرية متشابكة لا مركز لها. تركيا تُوظّف سوريا لفتح ممرات تجارية نحو الخليج والتحوّط أمام الأكراد.<sup><a href="#ref2">[2]</a></sup> أوروبا تُوظّف الانفتاح على دمشق لإعادة رسم حضورها في المتوسط بعد انسحاب أمريكي انتقائي. إسرائيل تُوظّف الوضع السوري كمنطقة عازلة وورقة تفاوض في الملف الإيراني. السعودية تُوظّف استثماراتها لمنع انفراد تركي بالنفوذ. وسوريا — بدورها — تُوظّف كل هؤلاء معاً لتمويل إعادة البناء وتأجيل الاستحقاقات الداخلية الصعبة. الحصيلة: <mark>لا أحد يتحكم في المشهد، ولكن الجميع يُشكّله</mark>.
+</p>
+
+<div class="analysis-box">
+  <span class="box-label">خريطة التوظيف — اللاعبون وأهدافهم الحقيقية</span>
+  <h4>ما الذي يُوظَّف لماذا؟</h4>
+
+  <p><span class="actor">تركيا:</span> تُوظّف سوريا لفتح ممر "البحار الأربعة" (خليج — بحر قزوين — متوسط — أسود)، ولتحييد الامتداد الكردي. انتهجت استراتيجية وزير التفويض قبل الأوان. التجارة الثنائية وصلت 3.7 مليار دولار في 2025 (+40%).<sup><a href="#ref2">[2]</a></sup> نقطة الضعف: ضغط على الشرعية خلال أحداث عسكرية سابقة لم تنسَ.</p>
+
+  <p><span class="actor">الاتحاد الأوروبي:</span> يُوظّف الانفتاح على دمشق لربط سوريا بممر IMEC وخلق قناة نفوذ مُستقلة عن واشنطن. حزمة 620 مليون يورو (2026-2027) تحمل هذا المنطق.<sup><a href="#ref3">[3]</a></sup> نقطة الضعف: أوروبا تتحرك دائماً بعد الفرص لا معها.</p>
+
+  <p><span class="actor">إسرائيل:</span> تُوظّف الفوضى السورية المُحكومة كحاجز بين منطقتها وما تبقى من شبكات إيرانية. لا مصلحة لها في سوريا موحّدة قوية. لكنها أكثر انشغالاً من أي وقت بالملف الإيراني المفتوح. معادلتها: الحفاظ على المنطقة العازلة دون استفزاز دمشق.</p>
+
+  <p><span class="actor">السعودية:</span> تُوظّف استثماراتها في سوريا لمنع هيمنة تركية منفردة على "سوريا السنّية" التي تراها في مجالها. لكنها تُوظّف كذلك العلاقة مع دمشق لتحسين موقفها في النظام الإقليمي الجديد الذي يُعاد تشكيله بعد حرب إيران.</p>
+
+  <p><span class="actor">الحكومة السورية:</span> تُوظّف الجميع لتحقيق حد أدنى: إعادة إعمار البنية التحتية المدمَّرة دون التنازل عن هامش السيادة. استراتيجية أحمد الشرع: تعظيم الموارد بأقل تبعية ممكنة. التحدي: الاستمرار في هذا التوازن مع تنامي الضغوط الداخلية.</p>
+
+  <p class="note">ملاحظة منهجية: هذه التحليلات مشتقة من سلوك إجرائي موثّق لا من نوايا مُعلَنة. الفارق حاسم في التحليل الجيوسياسي.</p>
+</div>
+
+<hr class="break">
+
+<h2>مشروع البحار الأربعة: التوظيف كحالة نموذجية</h2>
+
+<p>
+في التاسع من نيسان/أبريل 2026، أعلن وزير خارجية سوريا أسعد الشيباني عقب لقائه في أنقرة أن البلدين يبحثان "مشروع البحار الأربعة" — مشروعاً يجعل سوريا وتركيا معاً ممراً لإعادة توزيع الطاقة بين الخليج العربي وبحر قزوين والمتوسط والبحر الأسود.<sup><a href="#ref2">[2]</a></sup> الاسم يحمل أكثر مما يقول: أربعة بحار تعني أربعة مناطق نفوذ، وممراً يمرّ بسوريا يعني أن سوريا تُحوَّل من عبء إنساني في خطاب الغرب إلى "مفتاح لوجستي" في خطاب الجيوسياسة.
+</p>
+
+<p>
+بمفهوم ابن خلدون في المقدمة حين يتحدث عن "الموضع" كشرط للعمران — أي الموقع الجغرافي بوصفه عاملاً حضارياً لا مجرد معطى طبيعي — تكتسب سوريا في هذه اللحظة ما يمكن تسميته "ريع الموضع":<sup><a href="#ref9">[9]</a></sup> مكاسب استراتيجية تنتج من الموقع لا من القوة الذاتية. لكن ابن خلدون نفسه يُحذّر من أن الموضع وحده لا يكفي — فالعصبية الداخلية هي ما يُحوّل الموقع إلى قوة فعلية. وهنا تبدو سوريا في حالة "ريع موضع بلا عصبية مكتملة": يتعارك عليها الجميع لأن موقعها استثنائي، لكن قدرتها على تحويل هذا الاهتمام إلى سيادة فعلية تبقى رهينة مسار البناء الداخلي.
+</p>
+
+<p>
+التقاطع مع نظرية التوظيف هنا يُشير إلى مفارقة: مشروع البحار الأربعة يُوظَّف تركياً لربط أسواق الطاقة، ويُوظَّف سورياً لاستقطاب الاستثمار وشرعنة دمشق دولياً — لكن كلا التوظيفين يتعارضان في حالة نضوج أحدهما على حساب الآخر. <mark>التوافق الآني لا يعني التوافق الاستراتيجي</mark>، وهذا ما يجعل هذه المرحلة مُثيرة للتتبع وخطرة في آنٍ معاً.
+</p>
+
+<hr class="break">
+
+<h2>الماء بوصفه سلاحاً هيكلياً: حين يُعيد المناخ توزيع الجغرافيا</h2>
+
+<p>
+المناخ في التحليل الجيوسياسي كثيراً ما يُقدَّم بوصفه تهديداً موحّداً يطال الجميع بالتساوي. هذه القراءة مُضلِّلة. ما تُظهره البيانات هو آلية فرز جغرافية تُعيد توزيع القوة وليس كارثة متماثلة. في حوض الفرات والرافدين، رصدت دراسة World Weather Attribution أن موجة الجفاف بين 2020 و2023 كانت الثانية الأشد على الإطلاق في السجلات المناخية، وأن ارتفاع الحرارة 1.2 درجة مئوية جعل احتمال تكرارها عشرة أضعاف ما كانت عليه قبل التصنيع الحديث.<sup><a href="#ref10">[10]</a></sup> وفي عام 2025 تحديداً، وصف تقرير منظمة الأغذية والزراعة الأممية الجفاف السوري بأنه الأسوأ منذ 36 سنة، مع عجز في إنتاج القمح يبلغ 2.7 مليون طن.<sup><a href="#ref11">[11]</a></sup>
+</p>
+
+<p>
+لكن هناك طبقة أعمق لا تُقرأ كثيراً: المياه في سوريا ليست أزمة محلية فقط، إنها أزمة تُوظَّف جيوسياسياً. تركيا تتحكم في أكثر من 90% من تدفق الفرات عبر سد الأتاتورك ومنظومة GAP، وقد انخفض منسوب الفرات في سوريا منذ عام 1972 بنحو 40%.<sup><a href="#ref12">[12]</a></sup> هذا لا يُوصَف دقيقاً بأنه "أزمة مناخية" فحسب — إنه سلاح هيكلي ناعم يُعطي أنقرة رافعةً على دمشق لن تظهر في أي معاهدة مكتوبة.
+</p>
+
+<div class="climate-split">
+  <div class="c-card lose">
+    <span class="clabel">المناطق الهشّة مائياً ومناخياً</span>
+    الجزيرة السورية (الحسكة، دير الزور): انهيار زراعي متراكم منذ 2020. حوض الفرات: تراجع تدفق 40% منذ السبعينيات. جنوب سوريا (درعا، السويداء): ضغط على الموارد الجوفية. منطقة البادية: تمدّد التصحر نحو الشمال.
+  </div>
+  <div class="c-card gain">
+    <span class="clabel">مناطق الانتعاش النسبي</span>
+    الشمال الساحلي وجبال العلويين: هطولات فوق المتوسط في 2025-2026. منطقة حوران (جنوب): إعادة تشغيل مشاريع الري الأردنية-السورية. مرتفعات القلمو
+    
+    ن: تأثير خفيف لانزياح مسارات الأمطار شمالاً.
+  </div>
+</div>
+
+<p>
+تقرير جامعة الأمم المتحدة لعام 2025 يُقدّم إضاءة نقدية بالغة الأهمية: الحرب
+  في سوريا لم تنتج من الجفاف وحده — بل من قرارات حوكمة أزالت الدعم عن صغار المزارعين في شمال شرق البلاد بين 2008 و2009، مما جعلهم عاجزين عن امتصاص صدمة الجفاف.<sup><a href="#ref13">[13]</a></sup> الاستنتاج المنهجي: المناخ لا يُشعل الحرائق — بل يكشف من يملك خرطوماً ومن لا يملكه. في سوريا 2026، هذا السؤال لا يزال بلا إجابة مؤسسية واضحة.
+</p>
+
+<blockquote class="pull">
+"المشكلة في وصف الأزمة المائية بـ'الكارثة المناخية' أنها تُخفي المسؤولية السياسية خلف قوى طبيعية. التحليل الصادق يُفرّق بين ما يفعله المناخ وما تفعله الحوكمة — والثاني أكثر قابلية للتغيير بكثير."
+</blockquote>
+
+<hr class="break">
+
+<h2>التحليل السيناريوي: قراءة نوعية لطيف الممكن</h2>
+
+<p>
+ما يلي ليس نمذجة كميّة ولا محاكاة إحصائية. هو تحليل سيناريوي نوعي يُعيِّن متغيرات محورية ويرسم مسارات بناءً على اتجاهات موثّقة، مع إسناد أوزان احتمالية تقديرية بوصفها إطاراً للأولوية لا ادّعاءً بالدقة الرياضية. المتغيرات الحاكمة أربعة: نتيجة هدنة هرمز، مستوى نجاح الدمج العسكري الداخلي، حجم تدفق الاستثمار الإقليمي، والقرار السياسي بشأن الدستور والعقد الاجتماعي.
+</p>
+
+<div class="analysis-box">
+  <span class="box-label">تحليل سيناريوي نوعي — أوزان تقديرية للأولوية</span>
+
+  <table class="sc-table">
+    <thead>
+      <tr>
+        <th>السيناريو</th>
+        <th>الشروط المفعِّلة</th>
+        <th>الوزن التقديري</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>الاستقرار التراكمي</td>
+        <td>تمديد الهدنة الإيرانية + تدفق استثمار خليجي-تركي + دمج عسكري جزئي ناجح + حوار وطني محدود</td>
+        <td class="prob prob-a">مرتفع (40-45%)</td>
+      </tr>
+      <tr>
+        <td>الفوضى المُحكومة</td>
+        <td>تجدّد التوفترات الإيرانية + تعثّر الدمج + اقتصاد متعثّر يُبقي الفصائل في موقع تفاوض</td>
+        <td class="prob prob-b">متوسط (30-35%)</td>
+      </tr>
+      <tr>
+        <td>التفكّك التدريجي</td>
+        <td>فشل الدمج + انقطاع الاستثمار + أزمة شرعية داخلية تُغذّيها أزمة مياه حادة في الجنوب</td>
+        <td class="prob prob-c">منخفض (12-16%)</td>
+      </tr>
+      <tr>
+        <td>الاندماج الاستراتيجي</td>
+        <td>اتفاق دائم في هرمز + سوريا تُكمل مشروع البحار الأربعة + دستور توافقي في 2027-2028</td>
+        <td class="prob prob-d">منخفض جداً (7-10%)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="note">المنهجية: الأوزان مُستقاة من تقاطع المسارات الموثّقة في المصادر المُستشهد بها، وتمثّل إطاراً تحليلياً لا نتاج برنامج إحصائي. أي مطالبة بدقة أعلى مما تسمح به البيانات المتاحة هي ادعاء زائف بالعلمية.</p>
+</div>
+
+<p>
+ما يستحق التأمّل في هذه المصفوفة هو أن أكثر من ثلاثة أرباع السيناريوهات (الأول والثاني مجتمعَين) تبقى فيها سوريا دولة قائمة بشكل من الأشكال حتى 2030. هذا يُخالف الخطاب الدارج عن "الدول الفاشلة" ويُعيد التذكير بملاحظة الماوردي أن "ضعف السلطان لا يعني انعدام السلطة" — إذ يبقى الهيكل حتى حين تتفتّت الفاعلية.<sup><a href="#ref8">[8]</a></sup> المشكلة أن الفوضى المُحكومة ليست استقراراً — إنها نمط تحمل ، ضحاياه شعب يبقى في مرحلة انتظار دائم.
+</p>
+
+<p>
+المتغير الأكثر قدرة على تحريك السيناريو من بؤرة إلى أخرى ليس خارجياً — إنه <mark>مدى نجاح الحوار الوطني الذي وعد به الرئيس أحمد الشرع وما إذا كان سيُفضي إلى عقد اجتماعي فعلي أم مجرد إجراء توافقي شكلي</mark>. ابن خلدون كان سيصفه بمسألة العصبية: هل ثمة حامل جماعي لمشروع الدولة يتجاوز التحالفات الظرفية؟ هذا السؤال هو الفيصل الحقيقي.
+</p>
+
+<hr class="break">
+
+<h2>العقلانية المجزّأة وفخّ الكفاءة الجماعية</h2>
+
+<p>
+ثمة مفارقة بنيوية تُميّز هذه اللحظة: كل طرف يتصرف بعقلانية كاملة من منظوره الخاص. تركيا تُوسّع نفوذها الاقتصادي. أوروبا تُحسن صورتها وتؤمّن مصالحها. السعودية تُعادل تمدد أنقرة. سوريا تستثمر الهدوء النسبي للحصول على أكبر قدر من الدعم. لكن هذه العقلانيات الجزئية المتتالية تُنتج غياباً جماعياً للكفاءة: لا أحد يُفكّر في استدامة المنظومة التي يستنزفها الجميع. هذا ما يُسمّى في الإطار التحليلي "العقلانية المجزّأة" — rationality at the node level combined with irrationality at the system level.
+</p>
+
+<p>
+في التقليد العربي الإسلامي، يُقارب الشاطبي في "الموافقات" هذه الإشكالية حين يُفرّق بين المصلحة الجزئية والمصلحة الكلية، محذّراً من أن تتراكم المصالح الجزئية فتُفضي إلى تقويض الكلي.<sup><a href="#ref14">[14]</a></sup> سوريا نيسان/أبريل 2026 هي حالة كلاسيكية لهذا التوتر: مصالح كل طرف محمية لحظياً — وهشاشة المنظومة كلها تتصاعد يومياً.
+</p>
+
+<hr class="break">
+
+<h2>ما يبقى بعد كل الحسابات</h2>
+
+<p>
+في مقدمة ابن خلدون، حين يصف الدول في طور نهوضها، يُشير إلى لحظة بعينها تكون فيها مرونة الهيكل أعلى ما يكون — وهي اللحظة التي تُحسم فيها طبيعة العصبية الجديدة إلى الأبد تقريباً. سوريا تبدو في هذه اللحظة بالضبط: نافذة مفتوحة لن تبقى كذلك طويلاً.
+</p>
+
+<p>
+الأسئلة الفاصلة التي لا تُجيب عنها أي خريطة خارجية: هل سيُفضي "مشروع البحار الأربعة" إلى مكاسب سيادية فعلية لدمشق أم إلى تبعية مُلبَّسة بلغة الشراكة؟ هل سيُحسم ملف الدمج العسكري للفصائل بمنطق دولة أم بمنطق توازن قوى؟ وهل سيكون الحوار الوطني — إن انعقد — أداةً لبناء شرعية حقيقية أم طقساً إجرائياً يُضفي شرعية شكلية على توافق هشّ؟
+</p>
+
+<p>
+الإجابة عن هذه الأسئلة لن تأتي من أنقرة ولا من بروكسل ولا من الرياض. ستأتي من كيفية تعامل المكونات السورية — بتنوّعها ومطالبها وتاريخها المتشعّب — مع إعادة التفاوض على عقد الانتماء السياسي الذي دمّرته الحرب وأرجأ الحلُّ العسكري الحسمَ فيه.
+</p>
+
+<p>
+هناك نمط في التاريخ السياسي للمنطقة تُوثّقه مراحل التحوّل الكبرى من الدولة العباسية إلى ما بعد سايكس-بيكو: الفرص الكبرى لا تُضيَّع دفعة واحدة — بل بتراكم قرارات صغيرة تبدو كل منها معقولة في سياقها وتُنتج معاً مساراً كان يمكن تجنّبه. سوريا اليوم لديها نوافذ مفتوحة لم تكن مفتوحة في أي لحظة منذ 2011. ما إذا كانت ستمرّ منها أم ستنتظر حتى تُغلق — هذا هو السؤال الذي لا يُجيب عنه أي تحليل خارجي مهما بلغ من الدقة.
+</p>
+
+<p>
+وهرمز — الذي تنتهي هدنته في أي لحظة — سيُعطينا في الفترة القادمة مؤشراً أوّلياً على الإجابة.
+</p>
+
+<hr class="break">
+
+<!-- ============================= REFERENCES ============================= -->
+<div class="references">
+  <h2>المصادر والمراجع</h2>
+  <ol>
+    <li id="ref1">وقف إطلاق النار بين الولايات المتحدة وإيران (أبريل 2026) — Al Jazeera: <a href="https://www.aljazeera.com/news/2026/4/8/us-iran-ceasefire-deal-what-are-the-terms-and-whats-next" target="_blank">aljazeera.com/news/2026/4/8</a></li>
+    <li id="ref2">مشروع البحار الأربعة ومحادثات الطاقة السورية-التركية — Long War Journal / SANA: <a href="https://www.longwarjournal.org/archives/2026/04/syria-focuses-on-diplomacy-amid-iran-war.php" target="_blank">longwarjournal.org, April 10, 2026</a> — <a href="https://sana.sy/en/economic/2311789/" target="_blank">sana.sy, April 20, 2026</a></li>
+    <li id="ref3">استئناف اتفاقية التعاون الأوروبي-السورية وحزمة الـ620 مليون يورو — European Commission: <a href="https://policy.trade.ec.europa.eu/news/commission-proposes-full-resumption-eu-syria-cooperation-agreement-2026-04-20_en" target="_blank">policy.trade.ec.europa.eu, April 20, 2026</a></li>
+    <li id="ref4">عملية Epic Fury وحرب إيران 2026 — Britannica: <a href="https://www.britannica.com/event/2026-Iran-war" target="_blank">britannica.com/event/2026-Iran-war</a></li>
+    <li id="ref5">وضع مضيق هرمز والهدنة الهشة — Al Jazeera: <a href="https://www.aljazeera.com/news/2026/4/19/iran-war-what-is-happening-on-day-51-of-the-us-iran-conflict" target="_blank">aljazeera.com, April 19, 2026</a></li>
+    <li id="ref6">زيارة زيلينسكي لدمشق 5 أبريل 2026 — Long War Journal: <a href="https://www.longwarjournal.org/archives/2026/04/syria-focuses-on-diplomacy-amid-iran-war.php" target="_blank">longwarjournal.org, April 10, 2026</a></li>
+    <li id="ref7">اتفاقيات المجلس التنسيقي السوري-الأردني، عمّان 12 أبريل 2026 — SANA (مُشار إليه في): <a href="https://sana.sy/en/economic/2311789/" target="_blank">sana.sy, April 20, 2026</a></li>
+    <li id="ref8">الماوردي، الأحكام السلطانية والولايات الدينية، تحقيق أحمد مبارك البغدادي، الكويت: دار ابن قتيبة، 1989، فصل الوزارة.</li>
+    <li id="ref9">ابن خلدون، المقدمة، تحقيق درويش الجويدي، بيروت: المكتبة العصرية، 2005، الفصل الرابع (في المدن والأمصار ومواضعها).</li>
+    <li id="ref10">World Weather Attribution — Drought in Syria, Iraq and Iran: <a href="https://www.worldweatherattribution.org/human-induced-climate-change-compounded-by-socio-economic-water-stressors-increased-severity-of-drought-in-syria-iraq-and-iran/" target="_blank">worldweatherattribution.org</a></li>
+    <li id="ref11">FAO — أسوأ جفاف في 36 عاماً وعجز القمح في سوريا 2025: مُشار إليه في Syrian Future Movement: <a href="https://sfuturem.org/en/2025/08/water-reality-in-syria/" target="_blank">sfuturem.org, August 2025</a></li>
+    <li id="ref12">انخفاض منسوب الفرات وهيمنة السدود التركية — Fanack Water / Carnegie: <a href="https://water.fanack.com/publications/syrias-water-crisis-assessing-the-intersection-of-climate-change-and-geopolitical-interests/" target="_blank">water.fanack.com</a> — <a href="https://carnegieendowment.org/sada/2024/04/syrias-water-and-food-security-crisis" target="_blank">carnegieendowment.org, April 2024</a></li>
+    <li id="ref13">UNU-INWEH — The Drought-Migration-Conflict Nexus (2025): <a href="https://unu.edu/inweh/news/un-university-report-challenges-climate-change-sole-trigger-syrian-civil-war-exposing" target="_blank">unu.edu/inweh, January 2026</a></li>
+    <li id="ref14">الشاطبي، الموافقات في أصول الشريعة، تحقيق مشهور حسن آل سلمان، الدمام: دار ابن عفان، 1997، الجزء الثاني، كتاب المقاصد.</li>
+    <li id="ref15">مجلس الأمن الدولي — تقرير سوريا أبريل 2026: <a href="https://www.securitycouncilreport.org/monthly-forecast/2026-04/syria-90.php" target="_blank">securitycouncilreport.org, April 1, 2026</a></li>
+  </ol>
+</div>
+
+<div class="signature">
+  <strong>نايف شعبان</strong>
+  مدير الأبحاث، مشروع النماذج التراثية العربية التطبيقية<br>
+  منتدى الاستقلال للدراسات السياسية والاستراتيجية — IFSS دمشق<br>
+  
+</div>
+
+</div><!-- end body-wrap -->
+</body>
+</html>
